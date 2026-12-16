@@ -36,9 +36,9 @@ const BETA_FORM_URL =
   "https://docs.google.com/forms/d/1HMmlVgNwQaXCXv1a4vzKamCsj_Zcd9MP9ZsAMSGzU3U/viewform";
 
 export const metadata: Metadata = {
-  title: "Let's Go Bird! | Real-time bird ID from audio and video",
+  title: "Let's Go Bird! | Join the First Flock Android beta",
   description:
-    "LetsGoBird listens while you walk — identifying species, building your life list, rewarding every sighting. 600+ birds identified, 84% audio accuracy.",
+    "Help shape a birding app built in Maine. Try photo and sound identification, collect bird cards and join our 14-day Android beta interest list.",
   icons: {
     icon: "/favicon.ico",
   },
@@ -61,7 +61,7 @@ export default function RootLayout({
 
           {/* HEADER */}
           <header className="border-b border-border bg-card">
-            <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <div className="mx-auto flex flex-wrap gap-3 max-w-6xl items-center justify-between px-6 py-4">
               <a href="/" aria-label="Let's Go Bird home">
                 <BrandWordmark size="md" />
               </a>
@@ -69,7 +69,7 @@ export default function RootLayout({
               <nav className="flex items-center gap-5 text-sm">
                 <a
                   href="/"
-                  className="font-medium text-fg/80 transition hover:text-fg"
+                  className="hidden sm:inline font-medium text-fg/80 transition hover:text-fg"
                 >
                   Home
                 </a>
@@ -87,7 +87,7 @@ export default function RootLayout({
 
           {/* MAIN CONTENT */}
           <main className="flex-1">
-            <div className="mx-auto w-full max-w-6xl px-6 py-12">
+            <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-12">
               {children}
             </div>
           </main>

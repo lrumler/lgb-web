@@ -4,36 +4,33 @@ const BETA_FORM_URL =
 export default function Home() {
   return (
     <>
-      {/* HERO */}
-      <section className="pb-12 pt-6 sm:pb-20 sm:pt-10">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div>
-            <div className="inline-flex items-center rounded-full border border-border bg-card px-4 py-2 text-sm text-muted-fg">
-              Photo &middot; Video &middot; Audio &mdash; one session, every modality
-            </div>
+      <section className="grid items-center gap-8 rounded-[2rem] bg-[#103D36] px-6 py-10 text-[#fff7e5] sm:px-12 lg:grid-cols-[1.3fr_1fr]">
+        <div>
+          <p className="font-mono text-sm font-bold uppercase tracking-widest text-[#ffdb74]">First Flock · Android beta</p>
+          <h1 className="mt-5 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+            Got a bird photo you can’t ID?
+          </h1>
+          <p className="mt-5 max-w-xl text-lg leading-relaxed">Dig into your camera roll and try to stump Wobbly. Explore bird IDs by photo or sound, then collect cards for the birds you find.</p>
+          <p className="mt-4 leading-relaxed">We’re looking for 25 Android testers to stay enrolled for 14 days, try a few birds and tell us what surprised them. Beginners welcome.</p>
+          <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer"
+            className="mt-7 inline-flex rounded-2xl bg-[#ffdb74] px-6 py-4 font-bold text-[#103D36] transition hover:bg-white">
+            Join the First Flock
+          </a>
+          <p className="mt-3 text-sm text-[#d7e7dc]">Choose Android on the interest form. We’ll email invitations separately. On iPhone? Select iOS for future openings.</p>
+        </div>
+        <div className="mx-auto w-full max-w-80 rounded-full bg-[#fff7e5] lg:max-w-md">
+          <img src="/first-flock.png" alt="Wobbly flying toward you with wings spread" width={448} height={448} className="w-full" />
+        </div>
+      </section>
 
-            <h1 className="mt-6 font-display text-4xl font-extrabold tracking-tight text-fg sm:text-5xl">
-              Choose your own
-              <br className="hidden sm:block" /> birding adventure.
-            </h1>
-
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-fg/75 sm:text-lg">
-              Hunt for birds with your camera. Or pocket your phone and let us
-              listen. Either way, every bird earns XP.
-            </p>
-
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a
-                href={BETA_FORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
-              >
-                Join the Beta
-              </a>
-            </div>
-          </div>
-
+      <section className="grid items-center gap-10 py-14 lg:grid-cols-2">
+        <div>
+          <p className="font-mono text-sm font-bold uppercase tracking-widest text-primary">Built in Maine, together</p>
+          <h2 className="mt-4 font-display text-3xl font-bold leading-tight">One bird you know. One you don’t.</h2>
+          <p className="mt-5 text-lg leading-relaxed">That’s your first challenge. Start with a familiar face at the feeder. Then try that mystery bird from last summer. How close did we get?</p>
+          <p className="mt-4 leading-relaxed">If you know your birds, tell us which ID we missed. If you’re new to birding, tell us where you got stuck. Both help us decide what to fix next.</p>
+          <p className="mt-5 font-semibold">Lucas · Founder, Let’s Go Bird</p>
+        </div>
           {/* BIRD CARD GRID */}
           <div className="flex flex-col items-center gap-3 lg:items-end">
             <div className="grid w-full max-w-md grid-cols-2 gap-4">
@@ -79,89 +76,23 @@ export default function Home() {
                     <p className="text-center text-xs font-semibold text-fg">
                       {bird.name}
                     </p>
-                    <p className="mt-1 text-center text-[8px] text-muted-fg/70">
+                    <p className="mt-1 text-center text-[11px] text-muted-fg">
                       &copy; {bird.credit} &middot; CC BY
                     </p>
                   </div>
                 </div>
               ))}
             </div>
-            <p className="max-w-md text-center text-[10px] leading-relaxed text-muted-fg/70">
+            <p className="max-w-md text-center text-xs leading-relaxed text-muted-fg">
               Species photos &copy; their respective photographers via iNaturalist &middot; CC BY. Used with attribution.
             </p>
           </div>
-        </div>
       </section>
 
-      {/* STATS BAR — uses JetBrains Mono for the numbers, matching app stat
-          treatment in IdentifyScreen / ResultsScreen */}
-      <section className="pb-10">
-        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 rounded-full border border-border bg-card px-6 py-4 text-sm font-semibold text-fg shadow-soft">
-          <span><span className="font-mono">600+</span> birds identified</span>
-          <span className="text-fg/30">&middot;</span>
-          <span><span className="font-mono">84%</span> audio accuracy</span>
-          <span className="text-fg/30">&middot;</span>
-          <span><span className="font-mono">87%</span> photo accuracy</span>
-          <span className="text-fg/30">&middot;</span>
-          <span>beta launching April 2026</span>
-        </div>
-      </section>
-
-      {/* CAPTURE / POCKET FEATURE CARDS */}
-      <section className="pb-16">
-        <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-border bg-card p-8 shadow-soft">
-            <div className="mb-4 inline-flex items-center justify-center rounded-xl bg-surface-accent px-3 py-2 text-xs font-bold uppercase tracking-wider text-primary">
-              Capture mode
-            </div>
-            <h3 className="font-display text-xl font-extrabold tracking-tight text-fg">
-              Phone out, eyes up.
-            </h3>
-            <p className="mt-3 text-sm leading-relaxed text-fg/75">
-              Camera and audio running together. Spot the same bird by sight
-              AND sound for <span className="font-mono font-semibold text-brand-orange">2&times;</span> XP.
-            </p>
-          </div>
-
-          <div className="rounded-3xl border border-border bg-card p-8 shadow-soft">
-            <div className="mb-4 inline-flex items-center justify-center rounded-xl bg-surface-accent px-3 py-2 text-xs font-bold uppercase tracking-wider text-primary">
-              Pocket mode
-            </div>
-            <h3 className="font-display text-xl font-extrabold tracking-tight text-fg">
-              Phone away, just live.
-            </h3>
-            <p className="mt-3 text-sm leading-relaxed text-fg/75">
-              A gentle buzz tells you when a bird is found. Review your
-              session after your walk.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* BOTTOM CTA */}
-      <section className="pb-20">
-        <div className="rounded-3xl border border-border bg-card p-8 shadow-soft">
-          <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-            <div>
-              <h2 className="font-display text-2xl font-extrabold tracking-tight text-fg">
-                Help shape the beta.
-              </h2>
-              <p className="mt-2 text-sm text-fg/75">
-                Early access is limited. We&rsquo;re prioritizing active birders
-                and anyone who wants to make this the birding app they always
-                wanted.
-              </p>
-            </div>
-            <a
-              href={BETA_FORM_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center justify-center rounded-2xl bg-primary px-6 py-3 text-sm font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
-            >
-              Join the Beta
-            </a>
-          </div>
-        </div>
+      <section className="rounded-3xl bg-[#ffdb74] p-8 text-center text-[#103D36]">
+        <h2 className="font-display text-2xl font-bold">Ready to test with us?</h2>
+        <p className="my-4">Joining the interest list takes a minute. Your two weeks start when you opt in on Google Play.</p>
+        <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-2xl bg-[#103D36] px-6 py-3 font-bold text-white hover:underline">Sign up for the beta</a>
       </section>
     </>
   );
