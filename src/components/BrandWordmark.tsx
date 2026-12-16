@@ -14,7 +14,7 @@ interface BrandWordmarkProps {
  *
  * Mirrors apps/mobile/src/components/BrandWordmark.tsx so web and app share
  * the same two-color treatment: "Let's Go" in brand-dark, "Bird!" in
- * brand-orange, set in Unbounded ExtraBold paired with the hex logo mark.
+ * brand-orange, set in Unbounded ExtraBold paired with the Wobbly portrait.
  *
  * Use anywhere the brand needs to appear (header, hero, footer, share cards).
  */
@@ -23,7 +23,7 @@ export function BrandWordmark({
   centered = false,
   size = "md",
 }: BrandWordmarkProps) {
-  const logoSize = size === "sm" ? 32 : size === "lg" ? 56 : 40;
+  const logoSize = size === "sm" ? 40 : size === "lg" ? 72 : 52;
   const titleSize =
     size === "sm" ? "text-base" : size === "lg" ? "text-3xl" : "text-lg";
   const subtitleSize = size === "lg" ? "text-sm" : "text-xs";
@@ -34,15 +34,12 @@ export function BrandWordmark({
         centered ? "justify-center text-center" : ""
       }`}
     >
-      <Image
-        src="/logo-mark.png"
-        alt="Let's Go Bird"
-        width={logoSize}
-        height={logoSize}
-        className="shrink-0"
-        priority={size !== "sm"}
-        draggable={false}
-      />
+      <span className="relative block shrink-0 overflow-hidden rounded-full bg-[#ffdb74] ring-2 ring-[#103D36]"
+        style={{ width: logoSize, height: logoSize }}>
+        <Image src="/first-flock.png" alt="" fill sizes="144px"
+          className="origin-[48%_28%] scale-[1.86] object-contain"
+          priority={size !== "sm"} draggable={false} />
+      </span>
       <div className="leading-tight">
         <div
           className={`font-display font-extrabold tracking-tight ${titleSize}`}

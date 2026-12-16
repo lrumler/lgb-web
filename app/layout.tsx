@@ -36,11 +36,12 @@ const BETA_FORM_URL =
   "https://docs.google.com/forms/d/1HMmlVgNwQaXCXv1a4vzKamCsj_Zcd9MP9ZsAMSGzU3U/viewform";
 
 export const metadata: Metadata = {
-  title: "Let's Go Bird! | Join the First Flock Android beta",
+  title: "Let's Go Bird! | Join the First Flock beta on iPhone and Android",
   description:
-    "Help shape a birding app built in Maine. Try photo and sound identification, collect bird cards and join our 14-day Android beta interest list.",
+    "Help shape a birding app built in Maine. Try photo and sound identification, collect bird cards and join our iPhone TestFlight or Android beta interest list.",
   icons: {
-    icon: "/favicon.ico",
+    icon: "/first-flock.png",
+    apple: "/first-flock.png",
   },
 };
 
@@ -61,7 +62,7 @@ export default function RootLayout({
 
           {/* HEADER */}
           <header className="border-b border-border bg-card">
-            <div className="mx-auto flex flex-wrap gap-3 max-w-6xl items-center justify-between px-6 py-4">
+            <div className="mx-auto flex flex-wrap gap-3 max-w-6xl items-center justify-between px-4 py-4">
               <a href="/" aria-label="Let's Go Bird home">
                 <BrandWordmark size="md" />
               </a>
@@ -77,9 +78,9 @@ export default function RootLayout({
                   href={BETA_FORM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="rounded-2xl bg-primary px-5 py-2.5 font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
+                  className="rounded-2xl bg-primary px-3 py-2.5 font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
                 >
-                  Join the Beta
+                  Join beta
                 </a>
               </nav>
             </div>
