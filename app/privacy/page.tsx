@@ -7,6 +7,16 @@ export default function PrivacyPage() {
       <p style={{ color: "#555", marginBottom: "2rem" }}>
         Effective Date: June 15, 2026 · Version 2.0
       </p>
+      <section id="beta-signup" aria-labelledby="signup-heading" style={{ scrollMarginTop: "2rem", marginBottom: "1.5rem", background: "#e5f1df", color: "#103D36", borderRadius: 16, padding: "1.25rem" }}>
+        <h2 id="signup-heading" style={{ fontWeight: 700, fontSize: "1.25rem" }}>First Flock signup</h2>
+        <p>Let’s Go Bird uses Google Forms to collect your email and platform for beta invitations and follow-up. Your name, general birding area and suggestions are optional. Please leave out exact locations. <a href="https://policies.google.com/privacy" style={{ textDecoration: "underline" }}>Google’s privacy policy</a> applies to its services.</p>
+        <p style={{ marginTop: "0.75rem" }}>To leave the interest list or request deletion of your signup details, email <a href="mailto:admin@letsgobird.com" style={{ textDecoration: "underline", overflowWrap: "anywhere" }}>admin@letsgobird.com</a>.</p>
+      </section>
+      <section id="account-deletion" aria-labelledby="deletion-heading" style={{ scrollMarginTop: "2rem", marginBottom: "1.5rem", background: "#103D36", color: "#fff", borderRadius: 16, padding: "1.25rem" }}>
+        <h2 id="deletion-heading" style={{ fontWeight: 700, fontSize: "1.25rem" }}>Request account deletion</h2>
+        <p>To request deletion of your Let’s Go Bird account and associated data, email <a style={{ color: "#FFDA76", textDecoration: "underline", overflowWrap: "anywhere" }} href="mailto:admin@letsgobird.com?subject=Let%27s%20Go%20Bird%20account%20deletion">admin@letsgobird.com</a>. You can do this after uninstalling the app. Never send your password.</p>
+        <p>See Deletion and Data Retention below for timing and details about de-identified recordings and photos that may be kept.</p>
+      </section>
       <div
         style={{
           background: "#ffffff",
