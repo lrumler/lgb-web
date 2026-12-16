@@ -43,6 +43,7 @@ export default function Home() {
             <p className="mt-2">Everything else is optional. Please skip exact locations and nest sites. <a href="/privacy#beta-signup" className="font-semibold underline underline-offset-4">Signup privacy</a></p>
           </div>
           <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex rounded-2xl bg-[#103D36] px-5 py-3 font-bold text-white">Open signup form ↗</a>
+          <p className="mt-3 text-sm leading-relaxed">Having trouble with Google Forms? <a href="mailto:admin@letsgobird.com?subject=First%20Flock%20beta%20request" className="font-semibold underline underline-offset-4">Email us instead</a> with iPhone or Android. For Android, use your Google Play email.</p>
         </div>
       </section>
 
