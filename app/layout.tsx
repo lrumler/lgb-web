@@ -32,8 +32,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const BETA_FORM_URL =
-  "https://docs.google.com/forms/d/1HMmlVgNwQaXCXv1a4vzKamCsj_Zcd9MP9ZsAMSGzU3U/viewform";
+
 
 export const metadata: Metadata = {
   title: "Let's Go Bird! | Join the First Flock beta on iPhone and Android",
@@ -75,9 +74,7 @@ export default function RootLayout({
                   Home
                 </a>
                 <a
-                  href={BETA_FORM_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/#beta"
                   className="rounded-2xl bg-primary px-3 py-2.5 font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
                 >
                   Join beta
