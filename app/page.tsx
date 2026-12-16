@@ -12,7 +12,7 @@ export default function Home() {
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed">Dig into your camera roll and try to stump Wobbly. Explore bird IDs by photo or sound, then collect cards for the birds you find.</p>
           <p className="mt-4 leading-relaxed">Join our iPhone or Android beta. Try a few birds, tell us where you got stuck and help shape the next update. Beginners welcome.</p>
-          <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer"
+          <a href="#beta"
             className="mt-7 inline-flex rounded-2xl bg-[#ffdb74] px-6 py-4 font-bold text-[#103D36] transition hover:bg-white">
             Join the First Flock
           </a>
@@ -31,13 +31,18 @@ export default function Home() {
           <p className="mt-4 leading-relaxed">If you know your birds, tell us which ID we missed. If you’re new to birding, tell us where you got stuck. Both help us decide what to fix next.</p>
           <p className="mt-5 font-semibold">Lucas · Founder, Let’s Go Bird</p>
         </div>
-        <div className="rounded-3xl bg-[#e5f1df] p-6 sm:p-8">
+        <div id="beta" tabIndex={-1} className="scroll-mt-6 rounded-3xl bg-[#e5f1df] p-6 sm:p-8">
           <h2 className="font-display text-xl font-bold">Pick your beta</h2>
           <h3 className="mt-5 text-lg font-bold">iPhone · Apple TestFlight</h3>
           <p className="mt-1 leading-relaxed">Choose iOS on the signup form. When your invitation arrives, open it on your iPhone and follow the steps to install the beta with TestFlight.</p>
           <h3 className="mt-5 text-lg font-bold">Android · Google Play</h3>
           <p className="mt-1 leading-relaxed">Choose Android and use the email you use for Google Play. We’re looking for 25 testers who can stay enrolled for 14 days after opting in.</p>
-          <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block font-bold underline underline-offset-4">Request a beta invitation ↗</a>
+          <p className="mt-2 text-sm leading-relaxed">Already an internal tester? Wait for a closed-test invitation before leaving the internal test.</p>
+          <div className="mt-5 border-t border-[#103D36]/20 pt-4 text-sm leading-relaxed">
+            <p>We use Google Forms to collect your email and platform so we can follow up about the beta. Joining the list doesn’t enroll you in a test.</p>
+            <p className="mt-2">Everything else is optional. Please skip exact locations and nest sites. <a href="/privacy#beta-signup" className="font-semibold underline underline-offset-4">Signup privacy</a></p>
+          </div>
+          <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex rounded-2xl bg-[#103D36] px-5 py-3 font-bold text-white">Open signup form ↗</a>
         </div>
       </section>
 
@@ -68,7 +73,7 @@ export default function Home() {
       <section className="mt-10 rounded-3xl bg-[#ffdb74] p-8 text-center text-[#103D36]">
         <h2 className="font-display text-2xl font-bold">What’s hiding in your camera roll?</h2>
         <p className="my-4">Bring your mystery bird to the First Flock on iPhone or Android.</p>
-        <a href={BETA_FORM_URL} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-2xl bg-[#103D36] px-6 py-3 font-bold text-white hover:underline">Sign up for the beta</a>
+        <a href="#beta" className="inline-flex rounded-2xl bg-[#103D36] px-6 py-3 font-bold text-white hover:underline">Sign up for the beta</a>
       </section>
     </>
   );
