@@ -30,11 +30,11 @@ export function BrandWordmark({
 
   return (
     <div
-      className={`flex items-center gap-3 ${
+      className={`lgb-wordmark flex items-center gap-3 ${
         centered ? "justify-center text-center" : ""
       }`}
     >
-      <span className="relative block shrink-0 overflow-hidden rounded-full bg-[#ffdb74] ring-2 ring-[#103D36]"
+      <span className="lgb-logo-lockup relative block shrink-0 overflow-hidden rounded-full bg-[#ffdb74] ring-2 ring-[#103D36]"
         style={{ width: logoSize, height: logoSize }}>
         <Image src="/first-flock.png" alt="" fill sizes="144px"
           className="origin-[48%_28%] scale-[1.86] object-contain"
@@ -42,7 +42,7 @@ export function BrandWordmark({
       </span>
       <div className="leading-tight">
         <div
-          className={`font-display font-extrabold tracking-tight ${titleSize}`}
+          className={`lgb-wordmark-title font-display font-extrabold tracking-tight ${titleSize}`}
         >
           <span className="text-brand-dark">Let&rsquo;s Go</span>{" "}
           <span className="text-brand-orange">Bird!</span>
@@ -58,3 +58,4 @@ export function BrandWordmark({
     </div>
   );
 }
+

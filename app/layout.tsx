@@ -60,22 +60,22 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col">
 
           {/* HEADER */}
-          <header className="border-b border-border bg-card">
-            <div className="mx-auto flex flex-wrap gap-3 max-w-6xl items-center justify-between px-4 py-4">
-              <a href="/" aria-label="Let's Go Bird home">
+          <header className="lgb-site-header border-b border-border bg-card">
+            <div className="lgb-site-nav mx-auto flex flex-wrap gap-3 max-w-6xl items-center justify-between px-4 py-4">
+              <a href="/" className="lgb-nav-brand" aria-label="Let's Go Bird home">
                 <BrandWordmark size="md" />
               </a>
 
-              <nav className="flex items-center gap-5 text-sm">
+              <nav className="lgb-header-links flex items-center gap-5 text-sm">
                 <a
                   href="/"
-                  className="hidden sm:inline font-medium text-fg/80 transition hover:text-fg"
+                  className="lgb-home-link hidden sm:inline font-medium text-fg/80 transition hover:text-fg"
                 >
                   Home
                 </a>
                 <a
                   href="/#beta"
-                  className="rounded-2xl bg-primary px-3 py-2.5 font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
+                  className="lgb-nav-cta rounded-2xl bg-primary px-3 py-2.5 font-semibold text-primary-fg shadow-soft transition hover:opacity-90"
                 >
                   Join beta
                 </a>
@@ -85,13 +85,13 @@ export default function RootLayout({
 
           {/* MAIN CONTENT */}
           <main className="flex-1">
-            <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-12">
+            <div className="lgb-site-content mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-12">
               {children}
             </div>
           </main>
 
           {/* FOOTER */}
-          <footer className="border-t border-border bg-card">
+          <footer className="lgb-site-footer border-t border-border bg-card">
             <div className="mx-auto max-w-6xl px-6 py-8 text-sm text-muted-fg">
               <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
                 <div className="flex items-center gap-3">
@@ -99,7 +99,7 @@ export default function RootLayout({
                   <span className="text-muted-fg">© {year}</span>
                 </div>
 
-                <div className="flex items-center gap-5">
+                <nav aria-label="Footer" className="flex items-center gap-5">
                   <a href="/survey" className="transition hover:text-fg">
                     Survey
                   </a>
@@ -112,7 +112,7 @@ export default function RootLayout({
                   <a href="/terms" className="transition hover:text-fg">
                     Terms
                   </a>
-                </div>
+                </nav>
               </div>
             </div>
           </footer>
@@ -122,3 +122,4 @@ export default function RootLayout({
     </html>
   );
 }
+
